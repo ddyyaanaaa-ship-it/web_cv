@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV - Diyanatul Fauziyah</title>
+  <style>
+    :root{--bg:#f6e9ec;--accent:#d87b96;--card:#f2efee;--muted:#6b6b6b;--green:#2fa77a}
+    *{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif}
+    body{background:linear-gradient(180deg,#fef6f8 0%, #f4e9ef 100%);padding:30px;display:flex;justify-content:center}
+    .paper{width:900px;background:var(--bg);border-radius:18px;padding:28px;border:6px solid var(--accent);box-shadow:0 8px 30px rgba(0,0,0,0.08)}
+    .cv{display:grid;grid-template-columns:320px 1fr;gap:22px}
+
+    /* left column */
+    .left{background:var(--card);padding:20px;border-radius:14px;position:relative}
+    .photo{width:100%;aspect-ratio:1/1;border-radius:18px;overflow:hidden;border:6px solid rgba(0,0,0,0.06);display:flex;align-items:center;justify-content:center}
+    .photo img{width:100%;height:100%;object-fit:cover}
+    h1{margin:0;font-size:28px;color:#0f0f0f}
+    .role{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--green);color:#fff;font-weight:600;margin-top:10px}
+    .section{margin-top:18px}
+    .label{font-weight:700;background:linear-gradient(90deg,#fef 0,#fff 100%);padding:8px 12px;border-radius:12px;display:inline-block}
+    p.small{color:var(--muted);font-size:14px;line-height:1.45}
+    .icons{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+    .info-row{display:flex;gap:10px;align-items:center}
+    .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+
+    /* skills box */
+    .skills{background:#fff;padding:12px;border-radius:12px;margin-top:12px;border:2px solid rgba(0,0,0,0.03)}
+    .skill-item{display:flex;justify-content:space-between;margin:8px 0}
+    .dots{display:flex;gap:6px;align-items:center}
+    .dot-s{width:10px;height:10px;border-radius:50%;background:#eee}
+    .dot-s.f{background:var(--accent)}
+
+    /* right column */
+    .right{padding:20px;background:linear-gradient(180deg,#fff,#fff);border-radius:14px}
+    .heading{display:flex;justify-content:space-between;align-items:center}
+    .heading h2{margin:0;font-size:22px}
+    .box{margin-top:14px;padding:14px;background:var(--card);border-radius:12px;border:4px solid rgba(0,0,0,0.04)}
+    ul{margin:0;padding-left:18px;color:var(--muted)}
+    .work{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#ffdfe8;color:#000;font-weight:600}
+
+    /* responsive */
+    @media (max-width:800px){.paper{width:100%}.cv{grid-template-columns:1fr}.work{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="paper">
+    <div class="cv">
+      <aside class="left">
+        <div class="photo">
+          <img src="img/poto gue.jpg" alt="Foto Diyana">
+        </div>
+        <h1 style="margin-top:12px">Diyanatul Fauziyah</h1>
+        <div class="role">Pelajar</div>
+
+        <div class="section">
+          <div class="label">My Profile</div>
+          <p class="small">Saya orangnya lucu dan ceria. Senang berkreasi melalui editing video, make up, memasak, dan menari.</p>
+        </div>
+
+        <div class="section skills">
+          <div style="font-weight:700;margin-bottom:8px">Personal Skills</div>
+          <div class="skill-item"><div>Creative</div><div class="dots"><span class="dot-s f"></span><span class="dot-s f"></span><span class="dot-s f"></span><span class="dot-s"></span><span class="dot-s"></span></div></div>
+          <div class="skill-item"><div>Teamwork</div><div class="dots"><span class="dot-s f"></span><span class="dot-s f"></span><span class="dot-s"></span><span class="dot-s"></span><span class="dot-s"></span></div></div>
+          <div class="skill-item"><div>Attitude</div><div class="dots"><span class="dot-s f"></span><span class="dot-s f"></span><span class="dot-s f"></span><span class="dot-s f"></span><span class="dot-s"></span></div></div>
+        </div>
+
+        <div class="section">
+          <div class="label">Contact</div>
+          <div class="icons" style="margin-top:8px">
+            <div class="info-row"><span class="dot"></span><div class="small">082298847577</div></div>
+            <div class="info-row"><span class="dot" style="background:#2b8bd6"></span><div class="small">ddyyaanaaa@gmail.com</div></div>
+            <div class="info-row"><span class="dot" style="background:#833ab4"></span><div class="small">Instagram: @ddyana.eao</div></div>
+            <div class="info-row"><span class="dot" style="background:#f2994a"></span><div class="small">Alamat: Gg Sabur, Desa Tarikolot, Citeureup, Bogor</div></div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="right">
+        <div class="heading">
+          <h2>Education</h2>
+          <div class="badge">Sekolah</div>
+        </div>
+        <div class="box">
+          <ul>
+            <li>SDN Citeureup 01</li>
+            <li>MTS Yapida</li>
+            <li>SMA Yapida</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:18px" class="heading">
+          <h2>Experience & Organizations</h2>
+          <div class="badge">Aktif</div>
+        </div>
+        <div class="box work">
+          <div>
+            <strong>Organisasi Pelajar Darurrahmah</strong>
+            <p class="small" style="margin-top:6px">Aktif dalam kegiatan dan pembinaan siswa.</p>
+          </div>
+          <div>
+            <strong>Organisasi Pelajar Muhadoroh</strong>
+            <p class="small" style="margin-top:6px">Berpartisipasi dalam kegiatan seni dan keagamaan sekolah.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:18px" class="heading">
+          <h2>Skills</h2>
+          <div class="badge">Hobby</div>
+        </div>
+        <div class="box" style="display:flex;gap:12px;flex-wrap:wrap">
+          <div style="min-width:160px;padding:10px;border-radius:10px;background:#fff;border:2px solid rgba(0,0,0,0.03)">
+            <strong>Editing Video</strong>
+            <p class="small" style="margin-top:6px">Mahasiswa/pelajar pemula; menguasai aplikasi edit sederhana.</p>
+          </div>
+          <div style="min-width:160px;padding:10px;border-radius:10px;background:#fff;border:2px solid rgba(0,0,0,0.03)">
+            <strong>Make Up</strong>
+            <p class="small" style="margin-top:6px">Hobi bereksperimen dengan riasan.</p>
+          </div>
+          <div style="min-width:160px;padding:10px;border-radius:10px;background:#fff;border:2px solid rgba(0,0,0,0.03)">
+            <strong>Memasak</strong>
+            <p class="small" style="margin-top:6px">Menyukai memasak resep sederhana.</p>
+          </div>
+          <div style="min-width:160px;padding:10px;border-radius:10px;background:#fff;border:2px solid rgba(0,0,0,0.03)">
+            <strong>Menari</strong>
+            <p class="small" style="margin-top:6px">Aktif dalam kegiatan seni tari.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:18px" class="heading">
+          <h2>Kepribadian</h2>
+          <div class="badge">Traits</div>
+        </div>
+        <div class="box">
+          <p class="small" style="margin:0">Bertanggung jawab, disiplin, lucu, dan ceria.</p>
+        </div>
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>
